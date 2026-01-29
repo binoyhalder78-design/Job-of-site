@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deposit Funds | BinoyJob</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background: #f4f7f6; margin: 0; padding: 20px; }
+        .deposit-card { background: white; max-width: 500px; margin: auto; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .header { background: #007bff; color: white; padding: 20px; text-align: center; }
+        .content { padding: 25px; }
+        .method-box { display: flex; gap: 10px; margin-bottom: 20px; }
+        .method { flex: 1; border: 2px solid #eee; border-radius: 10px; padding: 10px; text-align: center; cursor: pointer; transition: 0.3s; }
+        .method:hover { border-color: #007bff; background: #f0f7ff; }
+        .method img { width: 40px; display: block; margin: 0 auto 5px; }
+        .info-box { background: #fff3cd; padding: 15px; border-radius: 8px; font-size: 14px; color: #856404; margin-bottom: 20px; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 8px; }
+        .btn-deposit { background: #28a745; color: white; width: 100%; padding: 15px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+    <div class="deposit-card">
+        <div class="header">
+            <h2 style="margin:0;">টাকা ডিপোজিট করুন</h2>
+            <p style="margin:5px 0 0;">বিকাশ, নগদ বা রকেট ব্যবহার করুন</p>
+        </div>
+
+        <div class="content">
+            <p><b>১. পেমেন্ট মেথড সিলেক্ট করুন:</b></p>
+            <div class="method-box">
+                <div class="method"><b>Bkash</b></div>
+                <div class="method"><b>Nagad</b></div>
+                <div class="method"><b>Rocket</b></div>
+            </div>
+
+            <div class="info-box">
+                <strong>নির্দেশনা:</strong> নিচের নাম্বারে 'Send Money' করার পর আপনার ট্রানজেকশন আইডি (TrxID) নিচে দিন।<br>
+                <span style="font-size: 18px; display: block; margin-top: 10px; color: #d63031;"><b>০১৭XXXXXXXX (Personal)</b></span>
+            </div>
+
+            <p><b>২. টাকার পরিমাণ (USD):</b></p>
+            <input type="number" placeholder="যেমন: $৫.০০ (১$ = ১২০ টাকা)">
+
+            <p><b>৩. ট্রানজেকশন আইডি (Transaction ID):</b></p>
+            <input type="text" placeholder="TrxID (যেমন: 8N77X92BP)">
+
+            <button class="btn-deposit">ডিপোজিট রিকোয়েস্ট পাঠান</button>
+        </div>
+    </div>
+
+</body>
+</html>

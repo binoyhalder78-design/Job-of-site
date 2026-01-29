@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post a New Job | BinoyJob</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="margin: 0; font-family: sans-serif; background: #f4f7f6;">
+
+    <div style="background: #2c3e50; color: white; padding: 15px; display: flex; justify-content: space-between; align-items: center;">
+        <span>Buyer Mode</span>
+        <button style="background: #e67e22; border: none; color: white; padding: 5px 10px; border-radius: 5px;">Switch to Worker</button>
+    </div>
+
+    <div style="padding: 20px;">
+        <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+            <h3 style="color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px;">নতুন কাজ পোস্ট করুন</h3>
+
+            <form>
+                <p><b>কাজের ক্যাটাগরি বেছে নিন:</b></p>
+                <select style="width: 100%; padding: 12px; border-radius: 5px; border: 1px solid #ccc;">
+                    <option>YouTube Subscribe</option>
+                    <option>Facebook Follow</option>
+                    <option>Website Visit</option>
+                    <option>Mobile App Install</option>
+                </select>
+
+                <p><b>কাজের শিরোনাম (Job Title):</b></p>
+                <input type="text" placeholder="যেমন: Watch Video & Subscribe" style="width: 100%; padding: 12px; border-radius: 5px; border: 1px solid #ccc; box-sizing: border-box;">
+
+                <p><b>আপনার কি কি প্রমাণ (Proof) লাগবে?</b></p>
+                <textarea placeholder="১. চ্যানেল নাম কি? ২. স্ক্রিনশট দিন..." style="width: 100%; height: 80px; padding: 10px; border-radius: 5px; border: 1px solid #ccc; box-sizing: border-box;"></textarea>
+
+                <div style="display: flex; gap: 10px; margin-top: 15px;">
+                    <div style="flex: 1;">
+                        <p><b>কতজন কর্মী লাগবে?</b></p>
+                        <input type="number" placeholder="যেমন: ১০০" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px;">
+                    </div>
+                    <div style="flex: 1;">
+                        <p><b>প্রতি কাজের বাজেট:</b></p>
+                        <input type="number" placeholder="$০.০৫০" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px;">
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px; background: #fff3cd; padding: 15px; border-radius: 5px; color: #856404;">
+                    <strong>মোট খরচ: $৫.০০</strong> (এডমিন ফি সহ)
+                </div>
+
+                <br>
+                <button type="submit" style="background: #28a745; color: white; width: 100%; padding: 15px; border: none; border-radius: 5px; font-weight: bold; font-size: 16px; cursor: pointer;">
+                    পোস্ট পাবলিশ করুন
+                </button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Master Panel | BinoyJob</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { display: flex; background: #f0f2f5; min-height: 100vh; }
+
+        /* বাম পাশের মেনুবার (Sidebar) */
+        .sidebar { width: 260px; background: #1c2d3d; color: white; padding: 20px; position: fixed; height: 100%; }
+        .sidebar h2 { text-align: center; margin-bottom: 30px; color: #3498db; }
+        .menu-item { padding: 12px; margin-bottom: 8px; cursor: pointer; border-radius: 8px; transition: 0.3s; list-style: none; }
+        .menu-item:hover { background: #34495e; color: #3498db; }
+        .active { background: #3498db; color: white; }
+
+        /* মেইন কন্টেন্ট এরিয়া */
+        .main-content { margin-left: 260px; width: calc(100% - 260px); padding: 30px; }
+        
+        /* উপরের স্ট্যাটাস কার্ডগুলো */
+        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 30px; }
+        .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .card h3 { color: #7f8c8d; font-size: 14px; text-transform: uppercase; }
+        .card p { font-size: 24px; font-weight: bold; margin-top: 10px; color: #2c3e50; }
+
+        /* টেবিল ডিজাইন (ইউজার ও জব কন্ট্রোল) */
+        .table-container { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th { text-align: left; padding: 12px; border-bottom: 2px solid #eee; color: #7f8c8d; }
+        td { padding: 12px; border-bottom: 1px solid #eee; font-size: 14px; }
+        .status { padding: 5px 10px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+        .pending { background: #fff3cd; color: #856404; }
+        .success { background: #d4edda; color: #155724; }
+        
+        /* কন্ট্রোল বাটন */
+        .btn { padding: 6px 12px; border: none; border-radius: 4px; cursor: pointer; font-size: 12px; }
+        .btn-edit { background: #3498db; color: white; }
+        .btn-delete { background: #e74c3c; color: white; margin-left: 5px; }
+
+        /* মোবাইল রেসপন্সিভ */
+        @media (max-width: 768px) {
+            .sidebar { width: 70px; padding: 10px; }
+            .sidebar h2, .menu-item span { display: none; }
+            .main-content { margin-left: 70px; width: calc(100% - 70px); }
+            .stats-grid { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>BinoyJob</h2>
+        <li class="menu-item active">📊 <span>Dashboard</span></li>
+        <li class="menu-item">👥 <span>Manage Users</span></li>
+        <li class="menu-item">💼 <span>Manage Jobs</span></li>
+        <li class="menu-item">💰 <span>Withdraw Requests</span></li>
+        <li class="menu-item">📢 <span>Post Notice</span></li>
+        <li class="menu-item">⚙️ <span>Settings</span></li>
+    </div>
+
+    <div class="main-content">
+        <h1 style="margin-bottom: 20px; color: #2c3e50;">Admin Overview</h1>
+
+        <div class="stats-grid">
+            <div class="card"><h3>Total Users</h3><p>12,450</p></div>
+            <div class="card"><h3>Active Jobs</h3><p>320</p></div>
+            <div class="card"><h3>Total Deposit</h3><p>$4,500</p></div>
+            <div class="card"><h3>Total Withdraw</h3><p>$2,100</p></div>
+        </div>
+
+        <div class="table-container">
+            <h3 style="color: #2c3e50;">Pending Withdraw Requests</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>User Name</th>
+                        <th>Method</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bappi Halder</td>
+                        <td>Bkash</td>
+                        <td>$25.00</td>
+                        <td><span class="status pending">Pending</span></td>
+                        <td>
+                            <button class="btn btn-edit">Approve</button>
+                            <button class="btn btn-delete">Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Rina Khan</td>
+                        <td>Nagad</td>
+                        <td>$10.50</td>
+                        <td><span class="status success">Completed</span></td>
+                        <td>
+                            <button class="btn btn-edit">View Details</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

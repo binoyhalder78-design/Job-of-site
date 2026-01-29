@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login | BinoyJob</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { 
+            margin: 0; 
+            height: 100vh; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            background: linear-gradient(135deg, #2c3e50, #2980b9); 
+        }
+        
+        .login-card {
+            background: white;
+            width: 90%;
+            max-width: 400px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .login-card h2 { color: #2c3e50; margin-bottom: 10px; }
+        .login-card p { color: #7f8c8d; font-size: 14px; margin-bottom: 25px; }
+
+        .input-group { text-align: left; margin-bottom: 15px; }
+        .input-group label { display: block; margin-bottom: 5px; color: #2c3e50; font-weight: bold; }
+        .input-group input { 
+            width: 100%; 
+            padding: 12px; 
+            border: 1px solid #ddd; 
+            border-radius: 8px; 
+            outline: none; 
+            transition: 0.3s;
+        }
+        .input-group input:focus { border-color: #2980b9; box-shadow: 0 0 5px rgba(41, 128, 185, 0.3); }
+
+        .login-btn {
+            background: #28a745;
+            color: white;
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        .login-btn:hover { background: #218838; transform: translateY(-2px); }
+
+        .footer-link { margin-top: 20px; font-size: 13px; color: #7f8c8d; }
+        .footer-link a { color: #2980b9; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>স্বাগতম!</h2>
+        <p>আপনার অ্যাকাউন্ট লগইন করুন</p>
+
+        <div class="input-group">
+            <label>ইমেইল অ্যাড্রেস</label>
+            <input type="email" placeholder="example@mail.com">
+        </div>
+
+        <div class="input-group">
+            <label>পাসওয়ার্ড</label>
+            <input type="password" placeholder="******">
+        </div>
+
+        <a href="dashboard.html" class="login-btn">লগইন করুন</a>
+
+        <div class="footer-link">
+            অ্যাকাউন্ট নেই? <a href="#">নতুন অ্যাকাউন্ট খুলুন</a>
+        </div>
+    </div>
+
+</body>
+</html>
